@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TransferVibe | Rezervasyon</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-900 text-white font-sans">
+    <div class="container mx-auto p-6">
+        <h1 class="text-3xl font-bold mb-8 text-cyan-400">🚐 TransferVibe Dashboard</h1>
+        
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="bg-slate-800 p-6 rounded-xl shadow-lg border border-slate-700">
+                <h2 class="text-xl mb-4 font-semibold">Yeni Rezervasyon</h2>
+                <form id="resForm" class="space-y-4">
+                    <input type="text" id="name" placeholder="Müşteri Adı" class="w-full p-2 rounded bg-slate-700 border border-slate-600 focus:outline-none focus:border-cyan-500">
+                    <input type="text" id="route" placeholder="Güzergah (Örn: Havalimanı - Otel)" class="w-full p-2 rounded bg-slate-700 border border-slate-600">
+                    <input type="datetime-local" id="date" class="w-full p-2 rounded bg-slate-700 border border-slate-600 text-gray-300">
+                    <button type="submit" class="w-full bg-cyan-600 hover:bg-cyan-500 transition p-2 rounded font-bold">Kaydet</button>
+                </form>
+            </div>
+
+            <div class="md:col-span-2">
+                <h2 class="text-xl mb-4 font-semibold">Aktif Transferler</h2>
+                <div id="resList" class="grid gap-4">
+                    </div>
+            </div>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
